@@ -59,7 +59,7 @@ async function checkForUpdates({ isFirstRun }) {
 	}
 }
 
-client.once('ready', async () => {
+client.once('clientReady', async () => {
 	console.log(`Logged in as ${client.user.tag}`);
 	await checkForUpdates({ isFirstRun: true });
 	setInterval(() => checkForUpdates({ isFirstRun: false }), CHECK_INTERVAL_MINUTES * 60 * 1000);
